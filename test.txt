@@ -1,0 +1,3 @@
+The quick brown fox jumps over the lazy dog.
+This codebase is a Go application designed to generate Excel attendance sheets. It reads a base Excel template and a JSON file containing holiday definitions. For a given month, it populates the attendance sheet with dates, days of the week, and marks "Present" for weekdays (excluding holidays) or the holiday name for holidays. The application can run as an HTTP server or be executed via command-line arguments to generate the attendance sheet.
+

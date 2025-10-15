@@ -14,15 +14,15 @@ type GenerateAttendanceRequest struct {
 
 // GenerateAttendanceResponse defines the structure for the API response after generating attendance.
 type GenerateAttendanceResponse struct {
-	Message    string `json:"message"`
-	FilePath   string `json:"filePath,omitempty"`
-	Error      string `json:"error,omitempty"`
+	Message  string `json:"message"`
+	FilePath string `json:"filePath,omitempty"`
+	Error    string `json:"error,omitempty"`
 }
 
 // generateAttendanceHandler handles requests to generate the Excel attendance sheet.
 func generateAttendanceHandler(w http.ResponseWriter, r *http.Request) {
 	if r.Method != http.MethodPost {
-		http.Error(w, "Only POST method is allowed", http.StatusMethodNotAllowed)
+		http.Error(w, "Only POST methodsdfasdf is allowed", http.StatusMethodNotAllowed)
 		return
 	}
 
@@ -105,4 +105,3 @@ func startServer(port string) {
 		log.Fatalf("Server failed to start: %v", err)
 	}
 }
-
